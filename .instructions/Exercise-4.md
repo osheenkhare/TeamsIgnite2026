@@ -27,7 +27,7 @@ The card will contain 5 action items based on the thread context, and users will
 
 6. [ ] Sign in using the following credentials:
 
-   - **Username:** `AlexW@@lab.CloudCredential(WWLM365E7).TenantName`
+   - **Username:** `AlexW@lab.CloudCredential(WWLM365E7).TenantName`
    - **TAP:** `@lab.CloudCredential(WWLM365E7).AlexWTAP`
 
    Skip any Teams messages prompting you to install the app or complete the getting-started steps.
