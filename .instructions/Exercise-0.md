@@ -22,7 +22,7 @@ In this exercise, you will:
    > This script may take up to 45 seconds to initialize
 
 3. [ ] Sign in using the following username & TAP (password):
-   - Username: `PattiF@@lab.CloudCredential(WWLM365E7).TenantName`
+   - Username: `PattiF@lab.CloudCredential(WWLM365E7).TenantName`
    - TAP (Temporary Access Pass): `@lab.CloudCredential(WWLM365E7).PattiFTAP`
 
    If prompted, select **Yes**. Wait for the account to be added to the device, then select **Done**. Wait ~45 sec after you sign in for the script to execute.
