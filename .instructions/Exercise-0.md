@@ -15,15 +15,15 @@ In this exercise, you will:
 
 1. [ ] Log in to Windows using the following password:
 
-   `@lab.VirtualMachine(Win11-Pro-Base).Password`
+   `<your-windows-password>`
 
 2. [ ] Click **Start** and run the shortcut: **Enable Sideloading**.
 
    > This script may take up to 45 seconds to initialize
 
 3. [ ] Sign in using the following username & TAP (password):
-   - Username: `PattiF@lab.CloudCredential(WWLM365E7).TenantName`
-   - TAP (Temporary Access Pass): `@lab.CloudCredential(WWLM365E7).PattiFTAP`
+   - Username: `<your-m365-username>`
+   - TAP (Temporary Access Pass): `<your-m365-temporary-access-pass>`
 
    If prompted, select **Yes**. Wait for the account to be added to the device, then select **Done**. Wait ~45 sec after you sign in for the script to execute.
 
@@ -54,15 +54,15 @@ In this exercise, you will:
 
 > Microsoft Foundry & Azure OpenAI are acting as the LLM provider for your agent. When users make requests to your agent, the requests are routed to this LLM provider for processing and response.
 
-1. [ ] Open the Microsoft Edge profile for `Azure Admin` from the **Start Menu**.
+1. [ ] Open the Microsoft Edge profile for your Azure administrator account from the **Start Menu**.
 2. [ ] Navigate to `ai.azure.com/nextgen`
 3. [ ] Sign in using the following username:
 
-   `@lab.CloudPortalCredential(User1).Username`
+   `<your-azure-admin-username>`
 
 4. [ ] Authenticate using the following TAP (Temporary Access Pass):
 
-   `@lab.CloudPortalCredential(User1).AccessToken`
+   `<your-azure-admin-temporary-access-pass>`
 
 5. [ ] Wait for Microsoft Foundry to complete the setup process (this will take ~1 minute).
 
@@ -77,7 +77,7 @@ In this exercise, you will:
 7. [ ] In Visual Studio Code, open the `.env` file and update it with the values copied from your Azure Foundry resource, as shown below:
 
    ```dotenv
-   AZURE_OPENAI_API_KEY=5kiBiDOuzD....sws7&X
+   AZURE_OPENAI_API_KEY=<your-azure-openai-api-key>
    AZURE_OPENAI_ENDPOINT=https://domain.openai.azure.com/openai/v1
    ```
 

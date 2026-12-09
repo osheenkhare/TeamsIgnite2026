@@ -12,7 +12,7 @@ In this exercise, you will:
 
 > In the following steps, you will start using the Teams CLI. Teams CLI is a collection of tools available to help developers build and modify their agent settings without having to leave their development environment. It also allows programmatic access to these tools via coding agents.
 
-1. [ ] Open the Microsoft Edge profile for `PattiF` from the **Start Menu**.
+1. [ ] Open the Microsoft Edge profile for your M365 account from the **Start Menu**.
 
    > If Edge displays this notification, click 'Got it'.
 
@@ -22,13 +22,13 @@ In this exercise, you will:
 
    If prompted, log in with:
 
-   `PattiF@@lab.CloudCredential(WWLM365E7).TenantName`
+   `<your-m365-username>`
 
    Authenticate using the following TAP (Temporary Access Pass):
 
-   `@lab.CloudCredential(WWLM365E7).PattiFTAP`
+   `<your-m365-temporary-access-pass>`
 
-   Once you have signed in as `PattiF`, **close the browser**.
+   Once you have signed in with your M365 account, **close the browser**.
 
    ![oa5hpxz1.jpg](.images/oa5hpxz1.jpg)
 
@@ -52,9 +52,9 @@ In this exercise, you will:
 
 4. [ ] Select the following user and continue:
 
-   `PattiF@@lab.CloudCredential(WWLM365E7).TenantName`
+   `<your-m365-username>`
 
-   > If prompted for a TAP, use the following: `@lab.CloudCredential(WWLM365E7).PattiFTAP`
+   > If prompted for a TAP, use the following: `<your-m365-temporary-access-pass>`
 
 5. [ ] After logging in, you should see Select Subscription.
 
@@ -118,11 +118,11 @@ In this exercise, you will:
 13. [ ] Select **Use the web app instead**.
 14. [ ] Sign in using the following username (If prompted):
 
-    `PattiF@@lab.CloudCredential(WWLM365E7).TenantName`
+   `<your-m365-username>`
 
     Authenticate using the following TAP (Temporary Access Pass):
 
-    `@lab.CloudCredential(WWLM365E7).PattiFTAP`
+   `<your-m365-temporary-access-pass>`
 
 15. [ ] Select Add to add the agent in Teams. Once added, click `Open`.
 

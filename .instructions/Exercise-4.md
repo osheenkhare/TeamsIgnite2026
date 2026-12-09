@@ -21,14 +21,14 @@ The card will contain 5 action items based on the thread context, and users will
 
 4. [ ] Interact with the generated card by clicking the buttons. The card should update to mark the selected items as **Done**.
 
-5. [ ] From the **Start Menu**, open the Microsoft Edge profile for `AlexW` and navigate to Teams using the following URL:
+5. [ ] From the **Start Menu**, open the Microsoft Edge profile for a second M365 account and navigate to Teams using the following URL:
 
    `https://aka.ms/mstfw`
 
 6. [ ] Sign in using the following credentials:
 
-   - **Username:** `AlexW@lab.CloudCredential(WWLM365E7).TenantName`
-   - **TAP:** `@lab.CloudCredential(WWLM365E7).AlexWTAP`
+   - **Username:** `<second-user-m365-username>`
+   - **TAP:** `<second-user-m365-temporary-access-pass>`
 
    Skip any Teams messages prompting you to install the app or complete the getting-started steps.
 

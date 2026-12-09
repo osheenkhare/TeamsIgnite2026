@@ -22,7 +22,7 @@ In this exercise, you will:
 
 5. [ ] When prompted for details, enter the following username:
 
-   `PattiF@@lab.CloudCredential(WWLM365E7).TenantName`
+   `<your-m365-username>`
 
 6. [ ] You can proceed to the next step while the script continues running in the background. Do not close this terminal until the script finishes. This takes ~2 minutes.
 
@@ -138,7 +138,7 @@ In this exercise, you will:
 ### Step 6: Cleanup
 
 1. [ ] After completing the tests, perform the following cleanup steps:
-   - **Minimize** the Edge window for PattiF.
+   - **Minimize** the Edge window for your M365 account.
    - Close the terminal window running the Teams CLI.
    - Close the terminal window running the Helper Conversation Script.
    - In VS Code, stop the locally running agent process by pressing **Ctrl + C** in the terminal.
